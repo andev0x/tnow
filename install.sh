@@ -2,14 +2,14 @@
 # Auto-install tnow.
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/andev0x/tnow/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/anxng/tnow/main/install.sh | sh
 #
 # The script prefers `go install` when a Go toolchain is available, and
 # otherwise downloads a prebuilt binary from the latest GitHub release.
 
 set -eu
 
-REPO="andev0x/tnow"
+REPO="anxng/tnow"
 INSTALL_DIR="${INSTALL_DIR:-$HOME/.local/bin}"
 
 mkdir -p "$INSTALL_DIR"

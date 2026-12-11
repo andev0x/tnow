@@ -20,7 +20,7 @@ Use GitHub's private vulnerability reporting:
 2. Select **Advisories** → **Report a vulnerability**.
 3. Include a description, affected version/commit, reproduction steps, and impact.
 
-If private reporting is unavailable, contact the maintainer through GitHub at [@andev0x](https://github.com/andev0x) and ask for a private channel. Do not include exploit details in a public message.
+If private reporting is unavailable, contact the maintainer through GitHub at [@anxng](https://github.com/anxng) and ask for a private channel. Do not include exploit details in a public message.
 
 Please include:
 

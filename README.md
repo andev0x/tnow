@@ -4,11 +4,11 @@
 
 `tnow` turns a bounded language intent into a bounded, validated LLM operation and prints the result with minimal ceremony. It is designed to feel like `grep`, `curl`, or `git`: fast, quiet, scriptable, and predictable.
 
-[![CI](https://github.com/andev0x/tnow/actions/workflows/ci.yml/badge.svg)](https://github.com/andev0x/tnow/actions/workflows/ci.yml)
+[![CI](https://github.com/anxng/tnow/actions/workflows/ci.yml/badge.svg)](https://github.com/anxng/tnow/actions/workflows/ci.yml)
 [![Go Version](https://img.shields.io/badge/Go-1.27-00ADD8?logo=go)](go.mod)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Download](https://img.shields.io/github/v/release/andev0x/tnow?label=download&logo=github)](https://github.com/andev0x/tnow/releases/latest)
+[![Download](https://img.shields.io/github/v/release/anxng/tnow?label=download&logo=github)](https://github.com/anxng/tnow/releases/latest)
 
 ```console
 $ tnow --to fr "The deployment failed unexpectedly."
@@ -54,7 +54,7 @@ Most LLM tools want to be a conversation. `tnow` wants to be a command.
 ### `go install` (recommended)
 
 ```bash
-go install github.com/andev0x/tnow/cmd/tnow@latest
+go install github.com/anxng/tnow/cmd/tnow@latest
 ```
 
 Make sure `$(go env GOPATH)/bin` is on your `PATH`.
@@ -62,7 +62,7 @@ Make sure `$(go env GOPATH)/bin` is on your `PATH`.
 ### Build from source
 
 ```bash
-git clone https://github.com/andev0x/tnow.git
+git clone https://github.com/anxng/tnow.git
 cd tnow
 go build -o tnow ./cmd/tnow
 ```
@@ -70,23 +70,23 @@ go build -o tnow ./cmd/tnow
 ### Homebrew
 
 ```bash
-brew tap andev0x/tap
+brew tap anxng/tap
 brew install tnow
 ```
 
 Or in one command:
 
 ```bash
-brew install andev0x/tap/tnow
+brew install anxng/tap/tnow
 ```
 
 ### Auto install (curl)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/andev0x/tnow/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/anxng/tnow/main/install.sh | sh
 ```
 
-[![Download](https://img.shields.io/badge/download-latest-blue?logo=github)](https://github.com/andev0x/tnow/releases/latest)
+[![Download](https://img.shields.io/badge/download-latest-blue?logo=github)](https://github.com/anxng/tnow/releases/latest)
 
 ### Verify
 
@@ -336,10 +336,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
 Released under the [MIT License](LICENSE).
 
-Copyright (c) 2026 andev0x.
+Copyright (c) 2026 anxng.
 
 ## Author
 
-**andev0x** — [github.com/andev0x](https://github.com/andev0x)
+**anxng** — [github.com/anxng](https://github.com/anxng)
 
 If `tnow` is useful to you, consider starring the repository or opening an issue with feedback.

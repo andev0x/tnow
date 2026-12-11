@@ -15,7 +15,7 @@ The default configuration uses Ollama at `http://localhost:11434` with the `tran
 ## Install
 
 ```bash
-go install github.com/andev0x/tnow/cmd/tnow@latest
+go install github.com/anxng/tnow/cmd/tnow@latest
 ```
 
 Ensure the Go bin directory is on your `PATH`:
@@ -27,7 +27,7 @@ export PATH="$(go env GOPATH)/bin:$PATH"
 Alternatively, build from a clone:
 
 ```bash
-git clone https://github.com/andev0x/tnow.git
+git clone https://github.com/anxng/tnow.git
 cd tnow
 go build -o tnow ./cmd/tnow
 ./tnow --help
@@ -36,7 +36,7 @@ go build -o tnow ./cmd/tnow
 Or install with Homebrew:
 
 ```bash
-brew tap andev0x/tap
+brew tap anxng/tap
 brew install tnow
 ```
 

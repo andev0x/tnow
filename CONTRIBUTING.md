@@ -33,7 +33,7 @@ For security issues, do **not** open a public issue. Follow [SECURITY.md](SECURI
 ### Clone and build
 
 ```bash
-git clone https://github.com/andev0x/tnow.git
+git clone https://github.com/anxng/tnow.git
 cd tnow
 go build ./...
 go build -o tnow ./cmd/tnow
@@ -73,7 +73,7 @@ brew install golangci-lint
 golangci-lint --version   # must be v2.x
 ```
 
-The repository uses [`.golangci.yml`](.golangci.yml) with the standard linter set, `go vet` checks, and `gofmt`/`goimports` (local prefix `github.com/andev0x/tnow`).
+The repository uses [`.golangci.yml`](.golangci.yml) with the standard linter set, `go vet` checks, and `gofmt`/`goimports` (local prefix `github.com/anxng/tnow`).
 
 ## Project layout
 

@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Homebrew installation via `brew tap andev0x/tap`.
+- Homebrew installation via `brew tap anxng/tap`.
 - Professional documentation set under `docs/`: getting started, CLI reference, TUI guide, configuration, languages, and architecture.
 - MIT license.
 - Contribution guide, code of conduct, security policy, issue templates, and pull request template.
@@ -38,5 +38,5 @@ Initial public release.
 - YAML configuration with JSON mirror, environment overrides, and private file permissions.
 - Unit tests for language resolution, configuration, runtime errors, providers, translation, analysis, CLI, and TUI layout.
 
-[Unreleased]: https://github.com/andev0x/tnow/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/andev0x/tnow/releases/tag/v0.1.0
+[Unreleased]: https://github.com/anxng/tnow/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/anxng/tnow/releases/tag/v0.1.0

@@ -60,7 +60,7 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the project maintainer through GitHub at
-[@andev0x](https://github.com/andev0x). All complaints will be reviewed and
+[@anxng](https://github.com/anxng). All complaints will be reviewed and
 investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the

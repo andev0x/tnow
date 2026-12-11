@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/andev0x/tnow/internal/runtime"
+	"github.com/anxng/tnow/internal/runtime"
 )
 
 func TestOpenAICompatibleGenerate(t *testing.T) {

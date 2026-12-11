@@ -1,6 +1,6 @@
 package analysis
 
-import "github.com/andev0x/tnow/internal/language"
+import "github.com/anxng/tnow/internal/language"
 
 type Request struct {
 	Word       string

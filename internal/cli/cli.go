@@ -10,10 +10,10 @@ import (
 	"os"
 	"strings"
 
-	"github.com/andev0x/tnow/internal/analysis"
-	"github.com/andev0x/tnow/internal/app"
-	"github.com/andev0x/tnow/internal/language"
-	"github.com/andev0x/tnow/internal/translation"
+	"github.com/anxng/tnow/internal/analysis"
+	"github.com/anxng/tnow/internal/app"
+	"github.com/anxng/tnow/internal/language"
+	"github.com/anxng/tnow/internal/translation"
 )
 
 // Run executes CLI mode. Returns exit code. -1 means launch TUI.

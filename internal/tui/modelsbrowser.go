@@ -7,8 +7,8 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/andev0x/tnow/internal/app"
-	"github.com/andev0x/tnow/internal/config"
+	"github.com/anxng/tnow/internal/app"
+	"github.com/anxng/tnow/internal/config"
 )
 
 // modelsModalHeight returns a fixed browser height for the current terminal.

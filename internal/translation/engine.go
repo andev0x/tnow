@@ -4,8 +4,8 @@ import (
 	"context"
 	"strings"
 
-	"github.com/andev0x/tnow/internal/language"
-	"github.com/andev0x/tnow/internal/runtime"
+	"github.com/anxng/tnow/internal/language"
+	"github.com/anxng/tnow/internal/runtime"
 )
 
 type Engine struct {

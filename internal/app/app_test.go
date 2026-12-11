@@ -4,7 +4,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/andev0x/tnow/internal/config"
+	"github.com/anxng/tnow/internal/config"
 )
 
 func isolateConfig(t *testing.T) {

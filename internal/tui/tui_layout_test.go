@@ -9,9 +9,9 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/andev0x/tnow/internal/app"
-	"github.com/andev0x/tnow/internal/config"
-	"github.com/andev0x/tnow/internal/language"
+	"github.com/anxng/tnow/internal/app"
+	"github.com/anxng/tnow/internal/config"
+	"github.com/anxng/tnow/internal/language"
 )
 
 func testModelWithProviders(t *testing.T) Model {

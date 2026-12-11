@@ -1,8 +1,8 @@
 # Default owners for everything in this repository.
-* @andev0x
+* @anxng
 
 # Documentation
-/docs/ @andev0x
+/docs/ @anxng
 
 # CI and repository configuration
-/.github/ @andev0x
+/.github/ @anxng

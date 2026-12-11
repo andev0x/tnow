@@ -1,4 +1,4 @@
-module github.com/andev0x/tnow
+module github.com/anxng/tnow
 
 go 1.27.0
 

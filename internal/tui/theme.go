@@ -9,7 +9,7 @@ import (
 
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/andev0x/tnow/internal/config"
+	"github.com/anxng/tnow/internal/config"
 )
 
 // ThemeColors is a complete color palette for the TUI. Themes are built from

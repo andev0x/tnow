@@ -9,9 +9,9 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/andev0x/tnow/internal/language"
-	"github.com/andev0x/tnow/internal/runtime"
-	"github.com/andev0x/tnow/internal/translation"
+	"github.com/anxng/tnow/internal/language"
+	"github.com/anxng/tnow/internal/runtime"
+	"github.com/anxng/tnow/internal/translation"
 )
 
 // blockingProvider holds Generate until the test releases it, simulating a

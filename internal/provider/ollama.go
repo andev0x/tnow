@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/andev0x/tnow/internal/runtime"
+	"github.com/anxng/tnow/internal/runtime"
 )
 
 type Ollama struct {

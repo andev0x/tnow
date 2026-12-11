@@ -7,9 +7,9 @@ import (
 	"github.com/charmbracelet/bubbles/spinner"
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/andev0x/tnow/internal/analysis"
-	"github.com/andev0x/tnow/internal/app"
-	"github.com/andev0x/tnow/internal/config"
+	"github.com/anxng/tnow/internal/analysis"
+	"github.com/anxng/tnow/internal/app"
+	"github.com/anxng/tnow/internal/config"
 )
 
 func TestHighlightMatches(t *testing.T) {

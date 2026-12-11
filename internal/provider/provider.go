@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/andev0x/tnow/internal/runtime"
+	"github.com/anxng/tnow/internal/runtime"
 )
 
 // Config holds provider connection settings.

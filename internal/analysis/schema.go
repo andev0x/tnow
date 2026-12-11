@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/andev0x/tnow/internal/language"
+	"github.com/anxng/tnow/internal/language"
 )
 
 // JSONSchema returns the strict instruction for the model. Both languages are

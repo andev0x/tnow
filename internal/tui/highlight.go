@@ -4,7 +4,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/andev0x/tnow/internal/analysis"
+	"github.com/anxng/tnow/internal/analysis"
 )
 
 var (

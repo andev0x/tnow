@@ -9,11 +9,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/andev0x/tnow/internal/analysis"
-	"github.com/andev0x/tnow/internal/app"
-	"github.com/andev0x/tnow/internal/language"
-	"github.com/andev0x/tnow/internal/runtime"
-	"github.com/andev0x/tnow/internal/translation"
+	"github.com/anxng/tnow/internal/analysis"
+	"github.com/anxng/tnow/internal/app"
+	"github.com/anxng/tnow/internal/language"
+	"github.com/anxng/tnow/internal/runtime"
+	"github.com/anxng/tnow/internal/translation"
 )
 
 type mockProvider struct {

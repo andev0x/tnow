@@ -15,11 +15,11 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/andev0x/tnow/internal/analysis"
-	"github.com/andev0x/tnow/internal/app"
-	"github.com/andev0x/tnow/internal/config"
-	"github.com/andev0x/tnow/internal/language"
-	"github.com/andev0x/tnow/internal/translation"
+	"github.com/anxng/tnow/internal/analysis"
+	"github.com/anxng/tnow/internal/app"
+	"github.com/anxng/tnow/internal/config"
+	"github.com/anxng/tnow/internal/language"
+	"github.com/anxng/tnow/internal/translation"
 )
 
 type Mode int

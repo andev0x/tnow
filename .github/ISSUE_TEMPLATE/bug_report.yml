@@ -8,7 +8,7 @@ body:
       value: |
         Thanks for reporting a bug. Please remove API keys and private text from logs before submitting.
 
-        For security vulnerabilities, do **not** open an issue — see [SECURITY.md](https://github.com/andev0x/tnow/blob/main/SECURITY.md).
+        For security vulnerabilities, do **not** open an issue — see [SECURITY.md](https://github.com/anxng/tnow/blob/main/SECURITY.md).
 
   - type: textarea
     id: description

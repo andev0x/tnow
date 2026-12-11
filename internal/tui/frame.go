@@ -10,7 +10,7 @@ import (
 	"github.com/charmbracelet/x/ansi"
 	"github.com/charmbracelet/x/cellbuf"
 
-	"github.com/andev0x/tnow/internal/config"
+	"github.com/anxng/tnow/internal/config"
 )
 
 // fitLine truncates and pads an ANSI-aware line to exactly width cells.

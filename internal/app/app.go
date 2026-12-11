@@ -7,12 +7,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/andev0x/tnow/internal/analysis"
-	"github.com/andev0x/tnow/internal/config"
-	"github.com/andev0x/tnow/internal/language"
-	"github.com/andev0x/tnow/internal/provider"
-	"github.com/andev0x/tnow/internal/runtime"
-	"github.com/andev0x/tnow/internal/translation"
+	"github.com/anxng/tnow/internal/analysis"
+	"github.com/anxng/tnow/internal/config"
+	"github.com/anxng/tnow/internal/language"
+	"github.com/anxng/tnow/internal/provider"
+	"github.com/anxng/tnow/internal/runtime"
+	"github.com/anxng/tnow/internal/translation"
 )
 
 type App struct {

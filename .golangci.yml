@@ -45,7 +45,7 @@ formatters:
   settings:
     goimports:
       local-prefixes:
-        - github.com/andev0x/tnow
+        - github.com/anxng/tnow
   exclusions:
     generated: lax
 
